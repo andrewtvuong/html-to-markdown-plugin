@@ -1,0 +1,23 @@
+{
+  "name": "html-to-markdown-plugin",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Chrome MV3 extension that converts the current page to clean, LLM-ready Markdown locally.",
+  "license": "Apache-2.0",
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "lint": "eslint src tests",
+    "verify-vendor": "bash scripts/verify-vendor.sh",
+    "pack": "bash scripts/pack.sh"
+  },
+  "devDependencies": {
+    "eslint": "9.18.0",
+    "jsdom": "26.0.0",
+    "vitest": "3.0.4"
+  }
+}

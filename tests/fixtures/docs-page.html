@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head><title>Fetch API</title></head>
+<body>
+<main>
+  <h1>Fetch API</h1>
+  <p>The Fetch API provides an interface for fetching resources. Read the <a href="/docs/Reference">reference</a> for details.</p>
+  <h2>Examples</h2>
+  <pre><code class="language-js">fetch('/api/data')
+  .then(r => r.json())
+  .then(console.log);</code></pre>
+  <h2>Options table</h2>
+  <table>
+    <thead>
+      <tr><th>Option</th><th>Type</th><th align="center">Default</th></tr>
+    </thead>
+    <tbody>
+      <tr><td>method</td><td>string</td><td align="center">GET</td></tr>
+      <tr><td>headers</td><td>object</td><td align="center">{}</td></tr>
+    </tbody>
+  </table>
+  <p>More info: <a href="/docs/headers">Headers</a>, <a href="/docs/body">Body</a>, <a href="/docs/body">Body again</a>.</p>
+</main>
+</body>
+</html>

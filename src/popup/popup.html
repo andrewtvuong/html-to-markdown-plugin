@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>HTML to Markdown</title>
+    <link rel="stylesheet" href="popup.css" />
+  </head>
+  <body>
+    <header class="hdr">
+      <h1>HTML &rarr; Markdown</h1>
+    </header>
+    <p id="status" class="status">Reading page&hellip;</p>
+    <div id="error" class="error" role="alert" hidden></div>
+    <div class="actions">
+      <button id="copy" class="btn" type="button" disabled>Copy Markdown</button>
+      <button id="download" class="btn" type="button" disabled>Download .md</button>
+    </div>
+    <details class="preview">
+      <summary>Preview</summary>
+      <pre id="preview"></pre>
+    </details>
+    <footer class="ftr">v0.1.0</footer>
+    <script type="module" src="popup.js"></script>
+  </body>
+</html>

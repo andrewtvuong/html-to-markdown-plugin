@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head><title>Blog Post Title</title></head>
+<body>
+<article>
+  <h1>How to Build Things</h1>
+  <p>This is the first paragraph with a <a href="/related-post">same-domain link</a> and a <a href="https://elsewhere.io/article">cross-domain link</a>.</p>
+  <p>Second paragraph with <strong>bold</strong> and <em>italic</em> text.</p>
+  <h2>Code example</h2>
+  <pre><code class="language-js">function hello() {
+  return "world";
+}</code></pre>
+  <h2>List of things</h2>
+  <ul>
+    <li>First item</li>
+    <li>Second item with <code>inline code</code></li>
+    <li>Third item
+      <ul>
+        <li>Nested item</li>
+      </ul>
+    </li>
+  </ul>
+  <p>An image: <img src="/img/diagram.png" alt="Diagram"></p>
+  <script>document.write('SCRIPT_PAYLOAD');</script>
+  <style>.x { color: red }</style>
+  <p>See also: <a href="javascript:alert(1)">bad link</a> and <a href="#section-1">jump</a>.</p>
+</article>
+</body>
+</html>
